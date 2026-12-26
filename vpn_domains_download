@@ -92,7 +92,7 @@ start_s
 
 start_d
 
-if [ "$CHANGED" != "0" ]; then
+#if [ "$CHANGED" != "0" ]; then
 
    if fw4 reload-sets 2>/dev/null; then
         /etc/init.d/firewall reload
@@ -102,4 +102,4 @@ if [ "$CHANGED" != "0" ]; then
 
    rm -- "$0"
 
-fi
+#fi
